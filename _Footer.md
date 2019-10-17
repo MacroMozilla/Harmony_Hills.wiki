@@ -1,1 +1,1 @@
-##  © Team Harmony Hills
+© Team Harmony Hills
